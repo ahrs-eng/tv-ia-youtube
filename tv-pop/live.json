@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:52:16.082Z",
+  "updated": "2026-11-29T06:56:59.971Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -11,9 +11,9 @@
       "weight": 3
     },
     {
-      "text": "Por que Marina Ruy Barbosa deixou de seguir Luma Costa nas redes sociais?",
-      "source": "GZH",
-      "date": "28 Nov 2026",
+      "text": "Boca de piano? Marina Ruy Barbosa aparece com dentes renovados e internet repara",
+      "source": "R7",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,6 +51,14 @@
       "weight": 3
     },
     {
+      "text": "Após acusar Marina Ruy Barbosa de roubar anel de R$ 6 milhões da família, primo de ex-noivo tem publicações retiradas das redes por ordem judicial",
+      "source": "G1",
+      "date": "09 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Ruy Barbosa sobe ao palco com IZA e canta \"Dona de Mim\" em São Paulo",
       "source": "Alô Alô Bahia",
       "date": "28 Nov 2026",
@@ -62,14 +70,6 @@
       "text": "Recém-solteira, Marina Ruy Barbosa tira roupa no palco e canta com IZA",
       "source": "Gazeta Carajás",
       "date": "28 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa exibe barriga trincada em evento em São Paulo; veja fotos",
-      "source": "Gshow",
-      "date": "27 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
