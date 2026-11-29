@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-29T15:38:01.217Z",
+  "updated": "2026-11-29T16:27:26.836Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa e IZA dividem o palco em festa da Calzedonia em São Paulo - Portal IN",
-      "source": "Pompeu Vasconcelos",
+      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
+      "source": "NaTelinha",
       "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
-      "source": "NaTelinha",
+      "text": "Marina Ruy Barbosa e IZA dividem o palco em festa da Calzedonia em São Paulo - Portal IN",
+      "source": "Pompeu Vasconcelos",
       "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
@@ -30,6 +30,14 @@
       "text": "Boca de piano? Marina Ruy Barbosa aparece com dentes renovados e internet repara",
       "source": "R7",
       "date": "29 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Por que Marina Ruy Barbosa deixou de seguir Luma Costa nas redes sociais?",
+      "source": "GZH",
+      "date": "28 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -59,14 +67,6 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa é cotada para interpretar Rita Lee em filme sobre a vida da cantora",
-      "source": "Teoria Cultural",
-      "date": "27 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa traz glamour Y2K em vestido rosa de paetês para jantar da Daslu",
       "source": "FFW",
       "date": "25 Nov 2026",
@@ -75,9 +75,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa solta a voz ao lado de Iza",
-      "source": "O Dia",
-      "date": "28 Nov 2026",
+      "text": "Marina Ruy Barbosa é cotada para interpretar Rita Lee em filme sobre a vida da cantora",
+      "source": "Teoria Cultural",
+      "date": "27 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
