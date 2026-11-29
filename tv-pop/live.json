@@ -1,15 +1,7 @@
 {
-  "updated": "2026-11-29T06:56:59.971Z",
+  "updated": "2026-11-29T08:14:31.378Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
-    {
-      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
-      "source": "UOL",
-      "date": "28 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
     {
       "text": "Boca de piano? Marina Ruy Barbosa aparece com dentes renovados e internet repara",
       "source": "R7",
@@ -19,17 +11,25 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa rebateu as críticas à série #Tremembé e antecipou novidades sobre a segunda temporada. Em entrevista ao UOL, nesta sexta-feira (27), a atriz defendeu a produção e destacou que a trama vai além do entretenimento, ao propor reflexõe",
-      "source": "Instagram",
-      "date": "29 Nov 2026",
+      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+      "source": "UOL",
+      "date": "28 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa exibe barriga trincada ao cantar “Dona de Mim” com Iza em evento em SP",
-      "source": "URB News",
+      "text": "Por que Marina Ruy Barbosa deixou de seguir Luma Costa nas redes sociais?",
+      "source": "GZH",
       "date": "28 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa rebateu as críticas à série #Tremembé e antecipou novidades sobre a segunda temporada. Em entrevista ao UOL, nesta sexta-feira (27), a atriz defendeu a produção e destacou que a trama vai além do entretenimento, ao propor reflexõe",
+      "source": "Instagram",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -45,6 +45,14 @@
     {
       "text": "Marina Ruy Barbosa solta a voz ao lado de Iza",
       "source": "O Dia",
+      "date": "28 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa exibe barriga trincada ao cantar “Dona de Mim” com Iza em evento em SP",
+      "source": "URB News",
       "date": "28 Nov 2026",
       "hot": true,
       "theme": "marina",
@@ -83,17 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa é cotada para interpretar Rita Lee em filme sobre a vida da cantora",
-      "source": "Teoria Cultural",
+      "text": "Marina Ruy Barbosa exibe barriga trincada em evento em São Paulo; veja fotos",
+      "source": "Gshow",
       "date": "27 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Ex-noivo de Marina Ruy Barbosa consegue decisão na Justiça após briga por anel de R$ 6 milhões",
-      "source": "UOL",
-      "date": "09 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
