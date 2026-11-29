@@ -1,11 +1,19 @@
 {
-  "updated": "2026-11-29T12:51:27.315Z",
+  "updated": "2026-11-29T13:58:49.852Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
-      "source": "UOL",
-      "date": "28 Nov 2026",
+      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
+      "source": "NaTelinha",
+      "date": "29 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa e IZA dividem o palco em festa da Calzedonia em São Paulo - Portal IN",
+      "source": "Pompeu Vasconcelos",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,6 +59,14 @@
       "weight": 3
     },
     {
+      "text": "Marina Ruy Barbosa traz glamour Y2K em vestido rosa de paetês para jantar da Daslu",
+      "source": "FFW",
+      "date": "25 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Ruy Barbosa solta a voz ao lado de Iza",
       "source": "O Dia",
       "date": "28 Nov 2026",
@@ -67,25 +83,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa traz glamour Y2K em vestido rosa de paetês para jantar da Daslu",
-      "source": "FFW",
-      "date": "25 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa sobe ao palco com IZA e canta \"Dona de Mim\" em São Paulo",
-      "source": "Alô Alô Bahia",
+      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+      "source": "UOL",
       "date": "28 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
-      "source": "NaTelinha",
-      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
