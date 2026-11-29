@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T22:40:14.200Z",
+  "updated": "2026-11-29T23:27:24.834Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
-      "source": "NaTelinha",
-      "date": "29 Nov 2026",
+      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+      "source": "UOL",
+      "date": "28 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -67,17 +67,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa se diverte em festa e arrisca dueto com IZA",
-      "source": "Band",
-      "date": "28 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
-      "source": "UOL",
-      "date": "28 Nov 2026",
+      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
+      "source": "NaTelinha",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -91,9 +83,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa resgata o brilho dos anos 2000 com look da Bottega Veneta - Portal IN",
-      "source": "Pompeu Vasconcelos",
-      "date": "26 Nov 2026",
+      "text": "Ex-noivo de Marina Ruy Barbosa consegue decisão na Justiça após briga por anel de R$ 6 milhões",
+      "source": "UOL",
+      "date": "09 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Após acusar Marina Ruy Barbosa de roubar anel de R$ 6 milhões da família, primo de ex-noivo tem publicações retiradas das redes por ordem judicial",
+      "source": "G1",
+      "date": "09 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
