@@ -1,19 +1,11 @@
 {
-  "updated": "2026-11-30T02:54:26.057Z",
+  "updated": "2026-11-30T13:00:32.167Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
       "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
       "source": "UOL",
       "date": "28 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa e IZA dividem o palco em festa da Calzedonia em São Paulo - Portal IN",
-      "source": "Pompeu Vasconcelos",
-      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -27,9 +19,17 @@
       "weight": 3
     },
     {
-      "text": "Boca de piano? Marina Ruy Barbosa aparece com dentes renovados e internet repara",
-      "source": "R7",
+      "text": "Marina Ruy Barbosa e IZA dividem o palco em festa da Calzedonia em São Paulo - Portal IN",
+      "source": "Pompeu Vasconcelos",
       "date": "29 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa é cotada para interpretar Rita Lee em filme sobre a vida da cantora",
+      "source": "Teoria Cultural",
+      "date": "27 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -43,9 +43,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa é cotada para interpretar Rita Lee em filme sobre a vida da cantora",
-      "source": "Teoria Cultural",
-      "date": "27 Nov 2026",
+      "text": "Boca de piano? Marina Ruy Barbosa aparece com dentes renovados e internet repara",
+      "source": "R7",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -75,14 +75,6 @@
       "weight": 3
     },
     {
-      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
-      "source": "NaTelinha",
-      "date": "29 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Ex-noivo de Marina Ruy Barbosa consegue decisão na Justiça após briga por anel de R$ 6 milhões",
       "source": "UOL",
       "date": "09 Nov 2026",
@@ -94,6 +86,14 @@
       "text": "Após acusar Marina Ruy Barbosa de roubar anel de R$ 6 milhões da família, primo de ex-noivo tem publicações retiradas das redes por ordem judicial",
       "source": "G1",
       "date": "09 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
+      "source": "NaTelinha",
+      "date": "29 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
