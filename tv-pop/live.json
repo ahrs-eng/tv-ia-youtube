@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-01T03:51:53.697Z",
+  "updated": "2026-12-01T22:17:50.990Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
+      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
+      "source": "Propmark",
+      "date": "01 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Ruy Barbosa compartilha cliques com abdômen à mostra e ganha elogios: 'Trincadona'",
       "source": "Gshow",
+      "date": "01 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Calzedonia lança nova campanha de verão com Marina Ruy Barbosa",
+      "source": "AdNews Brasil",
       "date": "01 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -21,38 +37,6 @@
     {
       "text": "Marina Ruy Barbosa quer focar no trabalho em fase solteira: 'Me emociono'",
       "source": "UOL",
-      "date": "30 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa fala sobre emendar trabalhos em sua fase como solteira: \"Muito grata\"",
-      "source": "O Tempo",
-      "date": "30 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa diz no que tem mais focado em sua fase solteira | Diário do Grande ABC - Notícias e informações",
-      "source": "Diário do Grande ABC",
-      "date": "30 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa compartilha cliques com abdômen trincado e ganha elogios",
-      "source": "Gshow",
-      "date": "01 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa chama atenção com novo sorriso e reacende debate sobre procedimentos dentários",
-      "source": "Terra",
       "date": "30 Nov 2026",
       "hot": true,
       "theme": "marina",
@@ -83,17 +67,33 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa traz glamour Y2K em vestido rosa de paetês para jantar da Daslu",
-      "source": "FFW",
-      "date": "25 Nov 2026",
+      "text": "Marina Ruy Barbosa solta a voz ao lado de Iza",
+      "source": "O Dia",
+      "date": "28 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+      "text": "Marina Ruy Barbosa compartilha cliques com abdômen trincado e ganha elogios",
+      "source": "Gshow",
+      "date": "01 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Ex-noivo de Marina Ruy Barbosa consegue decisão na Justiça após briga por anel de R$ 6 milhões",
       "source": "UOL",
-      "date": "28 Nov 2026",
+      "date": "09 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "'Dona de Mim': Marina Ruy Barbosa tira roupa durante performance de IZA e fica só de biquíni; fotos e vídeo",
+      "source": "Globo",
+      "date": "27 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
