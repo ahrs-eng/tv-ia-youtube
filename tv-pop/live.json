@@ -1,43 +1,59 @@
 {
-  "updated": "2026-12-02T17:43:30.636Z",
+  "updated": "2026-12-03T19:05:10.422Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa participa da criação de coleção de Natal da Schutz",
-      "source": "Propmark",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "High-low reinventado: Marina Ruy Barbosa combina saia Saint Laurent de 4,6 mil com chinelo de salto",
-      "source": "FFW",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Mãe de Marina Ruy Barbosa manda recado: 'Mexa comigo, mas não mexa com quem saiu de mim'",
-      "source": "Globo",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa lança coleção de Natal com sandália estilo chinelo de dedo com salto",
-      "source": "Terra",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "'Nenhum condenado é remunerado': Marina Ruy Barbosa rebate críticas a 'Tremembé'",
+      "text": "Marina Ruy Barbosa publica fotos de lingerie e recebe curtida de Vini Jr.",
       "source": "UOL",
-      "date": "28 Nov 2026",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Com look fitness, Marina Ruy Barbosa exibe força e agilidade durante treino de kickboxing",
+      "source": "Globo",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Flagrada! Marina Ruy Barbosa foi fotografada nesta quarta-feira (2) durante as gravações de “Obsessão”, nova série de suspense do Prime Video, no bairro de Santa Cecília, em São Paulo. Na trama, a atriz interpreta Lorena, uma criadora de conteúdo adult",
+      "source": "Instagram",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa acende o Natal da Life, a caçula que puxa a Vivara",
+      "source": "Jornal de Brasília",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Após fim de noivado, Marina Ruy Barbosa revela o que é inegociável em uma relação",
+      "source": "BNews Alagoas",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa revela o que considera indispensável em um relacionamento",
+      "source": "Roberta Jungmann",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa posa de lingerie, ganha curtida de Vini Jr. e elogios de famosos",
+      "source": "Jornal O Sul",
+      "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,49 +67,33 @@
       "weight": 3
     },
     {
-      "text": "Do conjunto marrom à saia com salto plataforma: Marina Ruy Barbosa na festa da Calzedonia",
-      "source": "FFW",
-      "date": "30 Nov 2026",
+      "text": "Após fim de noivado com anel de R$ 6 milhões, Marina Ruy Barbosa conta o que não aceita mais em um relacionamento",
+      "source": "Jornal Correio",
+      "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa quer focar no trabalho em fase solteira: 'Me emociono'",
-      "source": "UOL",
-      "date": "30 Nov 2026",
+      "text": "Após fim de noivado com anel de R$ 6 milhões, Marina Ruy Barbosa revela o que considera inegociável em uma relação",
+      "source": "Alô Alô Bahia",
+      "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "GiroPop: Dennis, Pedro Sampaio e Nadson O Ferinha agitam os lançamentos da semana",
+      "text": "Marina Ruy Barbosa revela condição indispensável em qualquer relação",
+      "source": "www.n3news.com.br",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa aposta em look semitransparente para evento em São Paulo",
       "source": "Gshow",
-      "date": "01 Dec 2026",
-      "hot": false,
-      "theme": "pop",
-      "weight": 1
-    },
-    {
-      "text": "Maisa, Avenida Brasil 2 e Marina Ruy Barbosa: veja o pacotão de novelas da Globo para 2027",
-      "source": "NaTelinha",
-      "date": "29 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa compartilha cliques com abdômen à mostra e ganha elogios: 'Trincadona'",
-      "source": "Gshow",
-      "date": "01 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Ex-noivo de Marina Ruy Barbosa consegue decisão na Justiça após briga por anel de R$ 6 milhões",
-      "source": "UOL",
-      "date": "09 Nov 2026",
+      "date": "25 Nov 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
