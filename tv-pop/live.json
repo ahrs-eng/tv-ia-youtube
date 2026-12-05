@@ -1,10 +1,66 @@
 {
-  "updated": "2026-12-04T18:49:34.322Z",
+  "updated": "2026-12-05T01:35:22.724Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
+      "text": "Marina Ruy Barbosa posa de biquíni em praia paradisíaca na Itália",
+      "source": "UOL",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Slip dress e paetês: Marina Ruy Barbosa estrela campanha de Natal da Life by Vivara",
       "source": "FFW",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa posa de biquíni em cenário paradisíaco na Itália: 'Mulher encantadora'",
+      "source": "Globo",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa exibe o corpo escultural de biquíni na Itália",
+      "source": "LeiaJá",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa posa de biquíni em local paradisíaco na Itália | Diário do Grande ABC - Notícias e informações",
+      "source": "Diário do Grande ABC",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Corpão em evidência! Solteira, Marina Ruy Barbosa exibe barriga definida e cintura fininha com biquínis cavados e estilosos em nova campanha da Calzedonia na Itália",
+      "source": "Terra",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
+      "source": "Propmark",
+      "date": "01 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa resgata registros de viagem a Taormina em fotos de biquíni",
+      "source": "Portal MPA",
       "date": "04 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -27,22 +83,6 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
-      "source": "Propmark",
-      "date": "01 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Flagrada! Marina Ruy Barbosa foi fotografada nesta quarta-feira (2) durante as gravações de “Obsessão”, nova série de suspense do Prime Video, no bairro de Santa Cecília, em São Paulo. Na trama, a atriz interpreta Lorena, uma criadora de conteúdo adult",
-      "source": "Instagram",
-      "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa brilha na campanha de Natal da Life by Vivara",
       "source": "Terra",
       "date": "04 Dec 2026",
@@ -51,49 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa estrela campanha de Natal da Life by Vivara - Portal IN",
-      "source": "Pompeu Vasconcelos",
-      "date": "03 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa posa de lingerie em ensaio natalino e deixa fãs babando",
-      "source": "R7 Entretenimento",
-      "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Após fim de noivado, Marina Ruy Barbosa revela o que é inegociável em uma relação",
-      "source": "BNews Alagoas",
-      "date": "03 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa posa de lingerie e ganha elogios de seguidores: 'Impecável'",
-      "source": "Gshow",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "High-low reinventado: Marina Ruy Barbosa combina saia Saint Laurent de 4,6 mil com chinelo de salto",
       "source": "FFW",
       "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa estrela campanha de Natal da Intimissimi",
-      "source": "UOL",
-      "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
