@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-05T01:35:22.724Z",
+  "updated": "2026-12-05T09:48:00.792Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
-    {
-      "text": "Marina Ruy Barbosa posa de biquíni em praia paradisíaca na Itália",
-      "source": "UOL",
-      "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
     {
       "text": "Slip dress e paetês: Marina Ruy Barbosa estrela campanha de Natal da Life by Vivara",
       "source": "FFW",
@@ -19,9 +11,25 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa posa de biquíni em cenário paradisíaco na Itália: 'Mulher encantadora'",
-      "source": "Globo",
-      "date": "04 Dec 2026",
+      "text": "Marina Ruy Barbosa aposta em look semitransparente para evento em São Paulo",
+      "source": "Gshow",
+      "date": "25 Nov 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa publica fotos de lingerie e recebe curtida de Vini Jr.",
+      "source": "UOL",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
+      "source": "Propmark",
+      "date": "01 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,40 +59,24 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
-      "source": "Propmark",
-      "date": "01 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa resgata registros de viagem a Taormina em fotos de biquíni",
-      "source": "Portal MPA",
-      "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa aposta em look semitransparente para evento em São Paulo",
-      "source": "Gshow",
-      "date": "25 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa publica fotos de lingerie e recebe curtida de Vini Jr.",
-      "source": "UOL",
+      "text": "Marina Ruy Barbosa estrela campanha de Natal da Life by Vivara - Portal IN",
+      "source": "Pompeu Vasconcelos",
       "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa brilha na campanha de Natal da Life by Vivara",
-      "source": "Terra",
+      "text": "Marina Ruy Barbosa posa de biquíni em praia paradisíaca na Itália",
+      "source": "UOL",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa posa de biquíni em cenário paradisíaco na Itália: 'Mulher encantadora'",
+      "source": "Globo",
       "date": "04 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -93,6 +85,14 @@
     {
       "text": "High-low reinventado: Marina Ruy Barbosa combina saia Saint Laurent de 4,6 mil com chinelo de salto",
       "source": "FFW",
+      "date": "02 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa posa de lingerie e ganha elogios de seguidores: 'Impecável'",
+      "source": "Gshow",
       "date": "02 Dec 2026",
       "hot": true,
       "theme": "marina",
