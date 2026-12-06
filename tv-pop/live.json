@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:13:35.880Z",
+  "updated": "2026-12-06T17:13:53.173Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -19,9 +19,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa abre álbum de viagem a destino paradisíaco na Itália e posa de biquíni; veja fotos",
-      "source": "Alô Alô Bahia",
-      "date": "05 Dec 2026",
+      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
+      "source": "Propmark",
+      "date": "01 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,8 +35,24 @@
       "weight": 3
     },
     {
-      "text": "Flagrada! Marina Ruy Barbosa foi fotografada nesta quarta-feira (2) durante as gravações de “Obsessão”, nova série de suspense do Prime Video, no bairro de Santa Cecília, em São Paulo. Na trama, a atriz interpreta Lorena, uma criadora de conteúdo adult",
-      "source": "Instagram",
+      "text": "Marina Ruy Barbosa posa de lingerie vinho e recebe elogios",
+      "source": "O Dia",
+      "date": "03 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa exibe o corpo escultural de biquíni na Itália",
+      "source": "LeiaJá",
+      "date": "04 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa revela o que considera indispensável em um relacionamento",
+      "source": "Roberta Jungmann",
       "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -78,22 +94,6 @@
       "text": "Marina Ruy Barbosa posa de biquíni em praia paradisíaca na Itália",
       "source": "UOL",
       "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Do conjunto marrom à saia com salto plataforma: Marina Ruy Barbosa na festa da Calzedonia",
-      "source": "FFW",
-      "date": "30 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Vini Jr curte Marina Ruy Barbosa de lingerie e reacende rumores; fotos",
-      "source": "NaTelinha",
-      "date": "03 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
