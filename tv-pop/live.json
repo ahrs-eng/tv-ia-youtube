@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-07T04:27:06.704Z",
+  "updated": "2026-12-07T16:01:42.454Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa explica se criminosos são pagos por Tremembé: 'Bom senso'",
-      "source": "Notícias da TV",
-      "date": "06 Dec 2026",
+      "text": "Marina Ruy Barbosa esclareceu uma dúvida que surgiu entre o público desde a estreia de #Tremembé”. Durante painel do Prime Video na CCXP26, neste domingo (6), a atriz respondeu se os criminosos retratados na série receberam algum pagamento pel",
+      "source": "Instagram",
+      "date": "07 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa esclareceu uma dúvida que surgiu entre o público desde a estreia de #Tremembé”. Durante painel do Prime Video na CCXP26, neste domingo (6), a atriz respondeu se os criminosos retratados na série receberam algum pagamento pel",
-      "source": "Instagram",
+      "text": "Marina Ruy Barbosa confirma a data de estreia da 2ª temporada de 'Tremembé'; veja o que já sabemos",
+      "source": "Exame",
       "date": "07 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -27,9 +27,57 @@
       "weight": 3
     },
     {
+      "text": "Marina Ruy Barbosa explica se criminosos são pagos por Tremembé: 'Bom senso'",
+      "source": "Notícias da TV",
+      "date": "06 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa diz se criminosos ganharam cachê por Tremembé",
+      "source": "Rondônia Dinâmica",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Tremembé | Suzane von Richthofen recebeu dinheiro pela série? Marina Ruy Barbosa responde",
       "source": "Omelete",
       "date": "06 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "CCXP: Marina Ruy Barbosa com aplicação brilhante no blazer e Débora Falabella de gravata",
+      "source": "Terra",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa revela estreia da 2ª temporada de Tremembé na CCXP",
+      "source": "BNews SP",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa está de volta no trailer da 2ª temporada de ‘Tremembé’; Confira!",
+      "source": "CinePOP Cinema",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa aprende alemão para viver Suzane von Richthofen em nova temporada de Tremembé",
+      "source": "MundoBA",
+      "date": "07 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -43,56 +91,8 @@
       "weight": 3
     },
     {
-      "text": "João Vicente de Castro defende Marina Ruy Barbosa após ataques sofridos por apoio a Lula na eleição presidencial",
-      "source": "Tempo Real",
-      "date": "06 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Slip dress e paetês: Marina Ruy Barbosa estrela campanha de Natal da Life by Vivara",
-      "source": "FFW",
-      "date": "04 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa protagoniza campanha de Natal da Intimissimi",
-      "source": "Propmark",
-      "date": "01 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa revela data de estreia da 2ª temporada de 'Tremembé'",
-      "source": "UOL",
-      "date": "06 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa aposta em look semitransparente para evento em São Paulo",
-      "source": "Gshow",
-      "date": "25 Nov 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "High-low reinventado: Marina Ruy Barbosa combina saia Saint Laurent de 4,6 mil com chinelo de salto",
-      "source": "FFW",
-      "date": "02 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Tremembé: Marina Ruy Barbosa esclarece se criminosos recebem dinheiro pela série; assista",
-      "source": "Hugo Gloss",
+      "text": "Marina Ruy Barbosa revela se criminosos ganham cachê por Tremembé",
+      "source": "Agora Litoral",
       "date": "07 Dec 2026",
       "hot": true,
       "theme": "marina",
