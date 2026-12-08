@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-07T16:01:42.454Z",
+  "updated": "2026-12-08T05:01:35.929Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa esclareceu uma dúvida que surgiu entre o público desde a estreia de #Tremembé”. Durante painel do Prime Video na CCXP26, neste domingo (6), a atriz respondeu se os criminosos retratados na série receberam algum pagamento pel",
-      "source": "Instagram",
-      "date": "07 Dec 2026",
+      "text": "Rui Barbosa no DNA: Marina Ruy Barbosa vai receber a maior honraria da instituição",
+      "source": "O GLOBO",
+      "date": "05 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -19,9 +19,17 @@
       "weight": 3
     },
     {
-      "text": "Rui Barbosa no DNA: Marina Ruy Barbosa vai receber a maior honraria da instituição",
-      "source": "O GLOBO",
-      "date": "05 Dec 2026",
+      "text": "Marina Ruy Barbosa aprende alemão para interpretar Suzane von Richthofen",
+      "source": "Band",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa revela segredo sobre Suzane Richthofen e é surpreendida por spoiler de 'Tremembé 2'",
+      "source": "Terra",
+      "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,9 +43,25 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa diz se criminosos ganharam cachê por Tremembé",
-      "source": "Rondônia Dinâmica",
+      "text": "Marina Ruy Barbosa esclareceu uma dúvida que surgiu entre o público desde a estreia de #Tremembé”. Durante painel do Prime Video na CCXP26, neste domingo (6), a atriz respondeu se os criminosos retratados na série receberam algum pagamento pel",
+      "source": "Instagram",
       "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa encarou desafio inusitado para viver Suzane von Richthofen em Tremembé 2",
+      "source": "NSC Total",
+      "date": "07 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa vai do vestido colorido da Bottega Veneta ao terno cinza para a CCXP no fim de semana",
+      "source": "FFW",
+      "date": "06 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,25 +75,9 @@
       "weight": 3
     },
     {
-      "text": "CCXP: Marina Ruy Barbosa com aplicação brilhante no blazer e Débora Falabella de gravata",
-      "source": "Terra",
-      "date": "07 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa revela estreia da 2ª temporada de Tremembé na CCXP",
-      "source": "BNews SP",
-      "date": "07 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa está de volta no trailer da 2ª temporada de ‘Tremembé’; Confira!",
-      "source": "CinePOP Cinema",
-      "date": "07 Dec 2026",
+      "text": "João Vicente de Castro defende Marina Ruy Barbosa após ataques sofridos por apoio a Lula na eleição presidencial",
+      "source": "Tempo Real",
+      "date": "06 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -86,14 +94,6 @@
       "text": "Tremembé: Marina Ruy Barbosa revela data de estreia da 2ª temporada na CCXP",
       "source": "Metrópoles",
       "date": "06 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa revela se criminosos ganham cachê por Tremembé",
-      "source": "Agora Litoral",
-      "date": "07 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
