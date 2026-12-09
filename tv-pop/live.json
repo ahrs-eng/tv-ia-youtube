@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-08T16:43:32.248Z",
+  "updated": "2026-12-09T02:10:40.127Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
+    {
+      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco e expõe ameaça após recusar raspar cabelo",
+      "source": "VEJA",
+      "date": "08 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
+      "source": "Poder360",
+      "date": "08 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
     {
       "text": "Marina Ruy Barbosa desmente Walcyr Carrasco sobre polêmica do cabelo: 'Fui corajosa'",
       "source": "UOL",
@@ -11,16 +27,24 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa inclui produto de farmácia na rotina de beleza; entenda os efeitos na pele",
-      "source": "O GLOBO",
+      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
+      "source": "GZH",
+      "date": "09 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "André Janones e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
+      "source": "Vero Notícias",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco sobre polêmica em Amor à Vida",
-      "source": "VEJA RIO",
+      "text": "Marina Ruy Barbosa e deputado Janones receberão a Medalha Rui Barbosa no Rio de Janeiro",
+      "source": "www.radio96fmns.com.br",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -35,8 +59,32 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
-      "source": "GZH",
+      "text": "Marina Ruy Barbosa inclui produto de farmácia na rotina de beleza; entenda os efeitos na pele",
+      "source": "O GLOBO",
+      "date": "08 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco sobre recusa em raspar o cabelo em “Amor à Vida”",
+      "source": "Mix FM",
+      "date": "08 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa estrela campanha de Natal da Intimissimi",
+      "source": "ABC da Comunicação",
+      "date": "08 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco; entenda polêmica",
+      "source": "tmc.com.br",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -45,54 +93,6 @@
     {
       "text": "Walcyr Carrasco afirma que Marina Ruy Barbosa não cumpriu combinado de raspar cabelo em novela: \"Me senti traído\"",
       "source": "papelpop",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa canta em alemão após desafio do paraense Ulisses Campbell",
-      "source": "O Liberal",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa e André Janones vão receber a Medalha Rui Barbosa",
-      "source": "Metrópoles",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa volta a falar sobre recusa em raspar o cabelo após declarações de Walcyr Carrasco",
-      "source": "URB News",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa rebate críticas de Walcyr Carrasco sobre Amor à Vida: \"Não foi combinado\"",
-      "source": "Omelete",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco e revela o que ouviu após recusar raspar o cabelo",
-      "source": "O GLOBO",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "O impasse de ‘Amor à Vida’ que ainda divide Marina Ruy Barbosa e Walcyr Carrasco",
-      "source": "VEJA",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
