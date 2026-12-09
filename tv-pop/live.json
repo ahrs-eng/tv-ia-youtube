@@ -1,19 +1,11 @@
 {
-  "updated": "2026-12-09T02:10:40.127Z",
+  "updated": "2026-12-09T14:53:46.854Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco e expõe ameaça após recusar raspar cabelo",
-      "source": "VEJA",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Janones e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
-      "source": "Poder360",
-      "date": "08 Dec 2026",
+      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
+      "source": "GZH",
+      "date": "09 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -27,40 +19,72 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
-      "source": "GZH",
+      "text": "Marina Ruy Barbosa esclarece se criminosos receberam dinheiro por ‘Tremembé’",
+      "source": "VEJA",
       "date": "09 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "André Janones e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
-      "source": "Vero Notícias",
+      "text": "Janones e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
+      "source": "Poder360",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa e deputado Janones receberão a Medalha Rui Barbosa no Rio de Janeiro",
-      "source": "www.radio96fmns.com.br",
-      "date": "08 Dec 2026",
+      "text": "Justiça manda retirar posts que associam ex-noivo e Marina Ruy Barbosa a crimes envolvendo anel de R$ 6 milhões",
+      "source": "Estado de Minas",
+      "date": "09 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Jornal Midiamax. . A atriz Marina Ruy Barbosa se pronunciou no X na madrugada desta terça-feira (8) após o escritor de novelas Walcyr Carrasco afirmar que ela teria descumprido um acordo de raspar o cabelo durante a trama da novela “Amor à Vida” (2013), da TV Globo. Em entrevista ao programa “Roda Viva”, da TV Cultura, na noite de segunda-feira (7), Walcyr explicou que a personagem de Marina, Nicole, enfrentaria um câncer agressivo e, por isso, teriam acordado desde o início que o cabelo seria raspado. Em resposta ao escritor, a atriz lamentou a falta de diálogo com o autor na época da novela. ✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região #midiamax #campograndems #noticias #matogrossodosul #ms",
-      "source": "Facebook",
-      "date": "08 Dec 2026",
+      "text": "Janones e Marina Ruy Barbosa vão receber Medalha Rui Barbosa",
+      "source": "Revista Oeste",
+      "date": "09 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa inclui produto de farmácia na rotina de beleza; entenda os efeitos na pele",
+      "text": "Marina Ruy Barbosa e André Janones serão condecorados com a Medalha Rui Barbosa",
+      "source": "Portal VV8",
+      "date": "09 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Rui Barbosa no DNA: Marina Ruy Barbosa vai receber a maior honraria da instituição",
       "source": "O GLOBO",
+      "date": "05 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Obsessão :: Começam as gravações de série com Marco Pigossi, Marina Ruy Barbosa e Any Gabrielly. Saiba mais!",
+      "source": "Papo de Cinema",
+      "date": "09 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Por que Marina Ruy Barbosa e Walcyr Carrasco brigaram? Entenda polêmica que voltou à tona após 13 anos",
+      "source": "Alô Alô Bahia",
+      "date": "09 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "André Janones, Randolfe Rodrigues e Marina Ruy Barbosa receberão Medalha Rui Barbosa",
+      "source": "Vero Notícias",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -69,30 +93,6 @@
     {
       "text": "Marina Ruy Barbosa rebate Walcyr Carrasco sobre recusa em raspar o cabelo em “Amor à Vida”",
       "source": "Mix FM",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa estrela campanha de Natal da Intimissimi",
-      "source": "ABC da Comunicação",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa rebate Walcyr Carrasco; entenda polêmica",
-      "source": "tmc.com.br",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Walcyr Carrasco afirma que Marina Ruy Barbosa não cumpriu combinado de raspar cabelo em novela: \"Me senti traído\"",
-      "source": "papelpop",
       "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
