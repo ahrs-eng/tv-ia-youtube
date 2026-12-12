@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-12T04:12:16.282Z",
+  "updated": "2026-12-12T19:43:04.852Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
-    {
-      "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
-      "source": "VEJA",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
     {
       "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
       "source": "UOL",
@@ -19,8 +11,16 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa: \"Me pediram desculpas no OFF, quero ver coragem no ON\"",
-      "source": "Metrópoles",
+      "text": "Nesta sexta-feira (11), Marina Ruy Barbosa recebeu a Medalha Rui Barbosa, a mais alta honraria concedida pela Fundação Casa Rui Barbosa. Na ocasião, a atriz se encontrou com o deputado federal André Janones (Rede-MG), que também foi homenagea",
+      "source": "Instagram",
+      "date": "11 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
+      "source": "VEJA",
       "date": "11 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -35,49 +35,9 @@
       "weight": 3
     },
     {
-      "text": "Alfaiataria de lã tropical: O look sob medida de Marina Ruy Barbosa para ganhar medalha",
-      "source": "FFW",
+      "text": "Marina Ruy Barbosa após não a Walcyr: \"Poderia ter acabado com a carreira\"",
+      "source": "Metrópoles",
       "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Nesta sexta-feira (11), Marina Ruy Barbosa recebeu a Medalha Rui Barbosa, a mais alta honraria concedida pela Fundação Casa Rui Barbosa. Na ocasião, a atriz se encontrou com o deputado federal André Janones (Rede-MG), que também foi homenagea",
-      "source": "Instagram",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa reforça apoio a Lula: “Estou do lado certo”",
-      "source": "Revista Fórum",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "‘Tenho certeza de que estou do lado certo’: Marina Ruy Barbosa sobre apoio a Lula",
-      "source": "VEJA",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa comentou, em vídeo, o antigo desentendimento com Walcyr Carrasco por decidir não raspar o cabelo durante a novela “Amor à Vida” (2013), da TV Globo. Em entrevista ao @fofocalizando nesta sexta-feira (11), a atriz relembrou uma co",
-      "source": "Instagram",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa recebe Medalha Rui Barbosa por sua contribuição à cultura brasileira",
-      "source": "UOL",
-      "date": "11 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -91,9 +51,49 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa teme extremistas após apoiar Lula: \"Não me arrependo\"",
-      "source": "Metrópoles",
-      "date": "11 Dec 2026",
+      "text": "Marina Ruy Barbosa reforça apoio a Lula: “Estou do lado certo”",
+      "source": "Revista Fórum",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
+      "source": "Santa Portal",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa quer retratação pública de famosas após pedidos de desculpas no privado",
+      "source": "noveen.com.br",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa manda indireta após amigas se afastarem por seu apoio ao presidente Lula",
+      "source": "O Tempo",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa celebra medalha que leva nome do tataravô: 'Honrar e perpetuar o legado'",
+      "source": "Alô Alô Bahia",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
+      "source": "GZH",
+      "date": "08 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
