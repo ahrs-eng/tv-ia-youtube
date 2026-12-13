@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-13T08:13:04.837Z",
+  "updated": "2026-12-13T23:51:51.999Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa falou brevemente sobre o fim de seu noivado com Abdul Fares e como está a relação com o empresário e os ex-segros. À repórter @arrudamonique, do portal @leodias, a atriz ainda explicou uma decisão sobre o relacionamento. Marin",
+      "text": "Pessoal, urgente! Marina Ruy Barbosa reagiu à torcida dos fãs sobre um possível romance com o deputado federal André Janones (REDE-MG). À repórter @arrudamonique, do portal @leodias, a atriz ainda se divertiu ao contar os comentários que leu na we",
       "source": "Instagram",
       "date": "13 Dec 2026",
       "hot": true,
@@ -13,22 +13,6 @@
     {
       "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
       "source": "UOL",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
-      "source": "VEJA",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa fala do legado da família ao receber medalha que leva nome do tataravô: 'Memórias'",
-      "source": "Globo",
       "date": "12 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -51,24 +35,16 @@
       "weight": 3
     },
     {
+      "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
+      "source": "VEJA",
+      "date": "11 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Ruy Barbosa reforça apoio a Lula: “Estou do lado certo”",
       "source": "Revista Fórum",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa rebate versão de Walcyr Carrasco sobre novela: \"Nós dois sabemos que não foi algo combinado\"",
-      "source": "GZH",
-      "date": "08 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
-      "source": "Santa Portal",
       "date": "12 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -83,9 +59,33 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa aposta em beleza sem excessos; entenda o movimento que valoriza a pele natural",
-      "source": "O GLOBO",
+      "text": "Marina Ruy Barbosa fala sobre ex-noivo e família dele: 'Ficava no meio'",
+      "source": "UOL",
+      "date": "13 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa teme extremistas após apoiar Lula: \"Não me arrependo\"",
+      "source": "Metrópoles",
       "date": "11 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa diz que se emocionou ao homenagear tataravô em cerimônia: 'Honra imensurável'",
+      "source": "Globo",
+      "date": "13 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa falou brevemente sobre o fim de seu noivado com Abdul Fares e como está a relação com o empresário e os ex-segros. À repórter @arrudamonique, do portal @leodias, a atriz ainda explicou uma decisão sobre o relacionamento. Marin",
+      "source": "Instagram",
+      "date": "12 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
