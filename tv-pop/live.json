@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-14T12:47:52.839Z",
+  "updated": "2026-12-15T10:35:44.929Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Pessoal, urgente! Marina Ruy Barbosa reagiu à torcida dos fãs sobre um possível romance com o deputado federal André Janones (REDE-MG). À repórter @arrudamonique, do portal @leodias, a atriz ainda se divertiu ao contar os comentários que leu na we",
-      "source": "Instagram",
+      "text": "Marina Ruy Barbosa revela incômodo com exposição familiar após fim do noivado: 'Muito chato'",
+      "source": "O GLOBO",
       "date": "14 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "O look de Reveillon perfeito: Marina Ruy Barbosa usa saia de plumas e salto agulha prateado",
+      "source": "FFW",
+      "date": "14 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "‘Tenho certeza de que estou do lado certo’: Marina Ruy Barbosa sobre apoio a Lula",
+      "source": "VEJA",
+      "date": "15 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -19,32 +35,48 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa diz que foi escolhida por Roberto Carlos para participar de cinebiografia",
-      "source": "Globo",
+      "text": "Pessoal, urgente! Marina Ruy Barbosa reagiu à torcida dos fãs sobre um possível romance com o deputado federal André Janones (REDE-MG). À repórter @arrudamonique, do portal @leodias, a atriz ainda se divertiu ao contar os comentários que leu na we",
+      "source": "Instagram",
+      "date": "13 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô em cerimônia no Rio - Portal IN",
+      "source": "Pompeu Vasconcelos",
       "date": "14 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
-      "source": "VEJA",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
+      "text": "\"Ator que não me obedecer não vai trabalhar mais comigo\": Ex-atriz da Globo relata pressão de Walcyr Carrasco para raspar os cabelos",
+      "source": "AdoroCinema",
+      "date": "09 Dec 2026",
+      "hot": false,
+      "theme": "pop",
+      "weight": 1
     },
     {
-      "text": "Marina Ruy Barbosa rebate polêmica sobre ex-noivado; entenda",
-      "source": "Entretê Spin OFF",
+      "text": "Marina Ruy Barbosa fala sobre exposição após fim do noivado",
+      "source": "Correio do Povo Penedo",
       "date": "14 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa: \"Me pediram desculpas no OFF, quero ver coragem no ON\"",
-      "source": "Metrópoles",
+      "text": "Marina Ruy Barbosa desabafa sobre conflitos com família do ex: \"Fico no meio\"",
+      "source": "Band",
+      "date": "14 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa aposta em beleza sem excessos; entenda o movimento que valoriza a pele natural",
+      "source": "O GLOBO",
       "date": "11 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -59,41 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa reage após torcida nas redes para romance com Janones: ‘Primeiro encontro deles’; assista",
-      "source": "Hugo Gloss",
-      "date": "13 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa aposta em beleza sem excessos; entenda o movimento que valoriza a pele natural",
-      "source": "O GLOBO",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa falou brevemente sobre o fim de seu noivado com Abdul Fares e como está a relação com o empresário e os ex-segros. À repórter @arrudamonique, do portal @leodias, a atriz ainda explicou uma decisão sobre o relacionamento. Marin",
-      "source": "Instagram",
-      "date": "12 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa fala sobre ex-noivo e família dele: 'Ficava no meio'",
       "source": "UOL",
       "date": "13 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa fala do legado da família ao receber medalha que leva nome do tataravô: 'Memórias'",
-      "source": "Globo",
-      "date": "12 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
