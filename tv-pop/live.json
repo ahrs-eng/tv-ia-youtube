@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:52:10.751Z",
+  "updated": "2026-12-16T15:49:34.620Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -43,20 +43,20 @@
       "weight": 3
     },
     {
-      "text": "\"Ator que não me obedecer não vai trabalhar mais comigo\": Ex-atriz da Globo relata pressão de Walcyr Carrasco para raspar os cabelos",
-      "source": "AdoroCinema",
-      "date": "09 Dec 2026",
-      "hot": false,
-      "theme": "pop",
-      "weight": 1
-    },
-    {
       "text": "Marina Ruy Barbosa: \"Me pediram desculpas no OFF, quero ver coragem no ON\"",
       "source": "Metrópoles",
       "date": "11 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
+    },
+    {
+      "text": "\"Ator que não me obedecer não vai trabalhar mais comigo\": Ex-atriz da Globo relata pressão de Walcyr Carrasco para raspar os cabelos",
+      "source": "AdoroCinema",
+      "date": "09 Dec 2026",
+      "hot": false,
+      "theme": "pop",
+      "weight": 1
     },
     {
       "text": "Marina Ruy Barbosa falou brevemente sobre o fim de seu noivado com Abdul Fares e como está a relação com o empresário e os ex-segros. À repórter @arrudamonique, do portal @leodias, a atriz ainda explicou uma decisão sobre o relacionamento. Marin",
@@ -83,17 +83,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa fala sobre desentendimento com Walcyr Carrasco",
-      "source": "VEJA",
-      "date": "15 Dec 2026",
+      "text": "Marina Ruy Barbosa teme extremistas após apoiar Lula: \"Não me arrependo\"",
+      "source": "Metrópoles",
+      "date": "11 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Janones agradece Marina Ruy Barbosa por apoiar Lula nas eleições",
-      "source": "Metrópoles",
-      "date": "11 Dec 2026",
+      "text": "‘Tenho certeza de que estou do lado certo’: Marina Ruy Barbosa sobre apoio a Lula",
+      "source": "VEJA",
+      "date": "14 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
