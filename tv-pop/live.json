@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T15:49:34.620Z",
+  "updated": "2026-12-16T22:54:57.097Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa revela incômodo com exposição familiar após fim do noivado: 'Muito chato'",
+      "text": "André Janones revela 'conexão' com Marina Ruy Barbosa, com quem tem encontro marcado",
       "source": "O GLOBO",
-      "date": "14 Dec 2026",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
+      "text": "Janones diz ter conexão com Marina Ruy Barbosa: 'Parece que a gente se conhece há 20 anos'",
       "source": "UOL",
-      "date": "12 Dec 2026",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,6 +35,14 @@
       "weight": 3
     },
     {
+      "text": "Janones diz ter conexão com Marina Ruy Barbosa e revela encontro",
+      "source": "O Tempo",
+      "date": "16 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "A cerimônia que premiou Marina Ruy Barbosa e André Janones no Rio",
       "source": "VEJA",
       "date": "11 Dec 2026",
@@ -43,20 +51,28 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa: \"Me pediram desculpas no OFF, quero ver coragem no ON\"",
-      "source": "Metrópoles",
-      "date": "11 Dec 2026",
+      "text": "Aos 31 anos, Marina Ruy Barbosa tem mansão cercada pela natureza em condomínio de luxo com teto de palha, baú de R$ 45 mil e obras de arte",
+      "source": "Gazeta de São Paulo",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "\"Ator que não me obedecer não vai trabalhar mais comigo\": Ex-atriz da Globo relata pressão de Walcyr Carrasco para raspar os cabelos",
-      "source": "AdoroCinema",
-      "date": "09 Dec 2026",
-      "hot": false,
-      "theme": "pop",
-      "weight": 1
+      "text": "Tony Auad: Marina Ruy Barbosa rebate declarações de Walcyr Carrasco sobre polêmica em novela",
+      "source": "GRU Diário",
+      "date": "16 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
+      "source": "UOL",
+      "date": "12 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
     },
     {
       "text": "Marina Ruy Barbosa falou brevemente sobre o fim de seu noivado com Abdul Fares e como está a relação com o empresário e os ex-segros. À repórter @arrudamonique, do portal @leodias, a atriz ainda explicou uma decisão sobre o relacionamento. Marin",
@@ -67,33 +83,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa fala sobre ex-noivo e família dele: 'Ficava no meio'",
-      "source": "UOL",
-      "date": "13 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa aposta em beleza sem excessos; entenda o movimento que valoriza a pele natural",
+      "text": "Marina Ruy Barbosa revela incômodo com exposição familiar após fim do noivado: 'Muito chato'",
       "source": "O GLOBO",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa teme extremistas após apoiar Lula: \"Não me arrependo\"",
-      "source": "Metrópoles",
-      "date": "11 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "‘Tenho certeza de que estou do lado certo’: Marina Ruy Barbosa sobre apoio a Lula",
-      "source": "VEJA",
       "date": "14 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "De biquíni, Marina Ruy Barbosa posa em praia da Sicília com livro",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
