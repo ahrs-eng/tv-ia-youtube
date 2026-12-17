@@ -1,66 +1,10 @@
 {
-  "updated": "2026-12-17T16:18:32.776Z",
+  "updated": "2026-12-17T20:41:57.356Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa e Janones: como começou a história que virou rumor de romance?",
-      "source": "O GLOBO",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
-      "source": "UOL",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa se pronunciou sobre uma entrevista do deputado federal André Janones (Rede-MG). Nesta quarta-feira (16), o político afirmou no videocast “Conversa Vai, Conversa Vem”, do @jornaloglobo, que estava conhecendo a atriz, e o trecho da",
-      "source": "Instagram",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa e André Janones se pronunciam sobre rumores de romance",
-      "source": "VEJA",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
-      "source": "CNN Brasil",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa afasta briga com André Janones após declaração polêmica",
-      "source": "Metrópoles",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Após falar em 'conexão', Janones posta esclarecimento sobre relação com Marina Ruy Barbosa; atriz reage com emoji",
-      "source": "O GLOBO",
+      "text": "Marina Ruy Barbosa e André Janones: entenda relação entre os dois após negativa de romance",
+      "source": "G1",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -83,8 +27,40 @@
       "weight": 3
     },
     {
-      "text": "Janones se manifesta após Marina Ruy Barbosa negar romance: \"Mal-entendido\"",
+      "text": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
+      "source": "CNN Brasil",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones esclarece mal-entendido com Marina Ruy Barbosa e nega romance entre os dois",
+      "source": "www.radio96fmns.com.br",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa afasta briga com André Janones após declaração polêmica",
       "source": "Metrópoles",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones força intimidade com Marina Ruy Barbosa e leva ‘pé na bunda preventivo’ da atriz",
+      "source": "R7 Entretenimento",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -93,6 +69,30 @@
     {
       "text": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
       "source": "Instagram",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa e Janones: como começou a história que virou rumor de romance?",
+      "source": "O GLOBO",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa e André Janones se pronunciam sobre rumores de romance",
+      "source": "VEJA",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa nega romance com Janones e impõe limite: 'Nada além'",
+      "source": "Notícias da TV",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
