@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T23:55:10.618Z",
+  "updated": "2026-12-18T04:13:49.604Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
       "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
       "source": "Instagram",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,16 +51,16 @@
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
+      "text": "Marina Ruy Barbosa afasta briga com André Janones após declaração polêmica",
+      "source": "Metrópoles",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa e André Janones negam boatos de interesse amoroso: “Não tem romance nenhum”",
-      "source": "papelpop",
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -75,8 +75,8 @@
       "weight": 3
     },
     {
-      "text": "Janones nega romance com Marina Ruy Barbosa após atriz se pronunciar",
-      "source": "Metrópoles",
+      "text": "Marina Ruy Barbosa e André Janones negam boatos de interesse amoroso: “Não tem romance nenhum”",
+      "source": "papelpop",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -91,9 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa e André Janones se pronunciam sobre rumores de romance",
-      "source": "VEJA",
-      "date": "17 Dec 2026",
+      "text": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
+      "source": "Instagram",
+      "date": "18 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
