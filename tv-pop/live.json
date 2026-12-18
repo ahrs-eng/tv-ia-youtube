@@ -1,10 +1,58 @@
 {
-  "updated": "2026-12-18T10:37:39.310Z",
+  "updated": "2026-12-18T16:29:55.814Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
+      "text": "Milly Lacombe: A vergonha que André Janones passou com Marina Ruy Barbosa tem nome",
+      "source": "UOL",
+      "date": "18 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "O empresário Abdul Fares estaria empenhado em reconquistar Marina Ruy Barbosa. Fontes revelaram à coluna \"Retratos da Vida\", do @jornaloglobo, as tentativas do empresário e até uma suposta confissão dele. Ainda foram entregues interações que o ex-",
+      "source": "Instagram",
+      "date": "18 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Ruy Barbosa e André Janones: entenda relação entre os dois após negativa de romance",
       "source": "G1",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa segue conversando com o ex-noivo; saiba bastidores",
+      "source": "Metrópoles",
+      "date": "18 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
+      "source": "CNN Brasil",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "André Janones diz que está ‘conhecendo’ Marina Ruy Barbosa e revela como se aproximou da atriz",
+      "source": "VEJA",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -27,41 +75,9 @@
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa se pronuncia sobre rumores de ‘affair’ com deputado André Janones",
-      "source": "VEJA",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Janones esclarece mal-entendido com Marina Ruy Barbosa e nega romance entre os dois",
-      "source": "www.radio96fmns.com.br",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
-      "source": "CNN Brasil",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa recebe recado de Leo Dias após polêmica com Janones",
-      "source": "Band",
-      "date": "17 Dec 2026",
+      "text": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
+      "source": "O GLOBO",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -75,25 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Ex-noivo de Marina Ruy Barbosa tenta reconquistar atriz; veja detalhes",
-      "source": "O GLOBO",
-      "date": "18 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
       "source": "UOL",
       "date": "16 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "A atriz Marina Ruy Barbosa se pronunciou nesta quarta-feira (16) para negar os rumores de um possível relacionamento com o deputado federal André Janones (Rede-MG). A manifestação ocorreu após o parlamentar afirmar, em entrevista ao podcast do jor",
-      "source": "Instagram",
-      "date": "18 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
