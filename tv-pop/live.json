@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-18T04:13:49.604Z",
+  "updated": "2026-12-18T10:37:39.310Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
-    {
-      "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
-      "source": "Instagram",
-      "date": "18 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
     {
       "text": "Marina Ruy Barbosa e André Janones: entenda relação entre os dois após negativa de romance",
       "source": "G1",
@@ -19,17 +11,33 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa se pronuncia sobre rumores de ‘affair’ com deputado André Janones",
-      "source": "VEJA",
+      "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
+      "source": "Instagram",
       "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa se pronuncia sobre rumores de ‘affair’ com deputado André Janones",
+      "source": "VEJA",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,7 +59,15 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa afasta briga com André Janones após declaração polêmica",
+      "text": "Marina Ruy Barbosa recebe recado de Leo Dias após polêmica com Janones",
+      "source": "Band",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "\"A gente está se conhecendo\", diz Janones sobre Marina Ruy Barbosa",
       "source": "Metrópoles",
       "date": "17 Dec 2026",
       "hot": true,
@@ -59,33 +75,17 @@
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Janones força intimidade com Marina Ruy Barbosa e leva ‘pé na bunda preventivo’ da atriz",
-      "source": "R7 Entretenimento",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa e André Janones negam boatos de interesse amoroso: “Não tem romance nenhum”",
-      "source": "papelpop",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Após falar em 'conexão', Janones posta esclarecimento sobre relação com Marina Ruy Barbosa; atriz reage com emoji",
+      "text": "Ex-noivo de Marina Ruy Barbosa tenta reconquistar atriz; veja detalhes",
       "source": "O GLOBO",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
