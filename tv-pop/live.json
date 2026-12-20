@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:53:36.469Z",
+  "updated": "2026-12-20T13:04:11.294Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -14,6 +14,14 @@
       "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
       "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Rui Barbosa sabe quem é o ‘cavalheiro’ Janones? Seus patrocinadores estão de acordo?",
+      "source": "Claudio Dantas",
+      "date": "20 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -43,14 +51,6 @@
       "weight": 3
     },
     {
-      "text": "Marina Rui Barbosa sabe quem é o ‘cavalheiro’ Janones? Seus patrocinadores estão de acordo?",
-      "source": "Claudio Dantas",
-      "date": "20 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa segue conversando com o ex-noivo; saiba bastidores",
       "source": "Metrópoles",
       "date": "18 Dec 2026",
@@ -67,17 +67,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa sobre Janones: 'Não tem romance nenhum'",
-      "source": "O GLOBO",
-      "date": "17 Dec 2026",
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
-      "source": "UOL",
-      "date": "16 Dec 2026",
+      "text": "Marina Ruy Barbosa sobre Janones: 'Não tem romance nenhum'",
+      "source": "O GLOBO",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
