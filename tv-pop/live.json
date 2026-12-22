@@ -1,18 +1,34 @@
 {
-  "updated": "2026-12-22T10:48:58.120Z",
+  "updated": "2026-12-22T17:51:17.773Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
-      "source": "UOL",
-      "date": "16 Dec 2026",
+      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
+      "source": "FFW",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
-      "source": "O GLOBO",
+      "text": "Os detalhes da mesa de pré-Natal montada por Marina Ruy Barbosa",
+      "source": "VEJA RIO",
+      "date": "22 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra mesa luxuosa pra ceia de Natal antecipada com os pais",
+      "source": "Globo",
+      "date": "22 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
       "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -30,6 +46,14 @@
       "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
       "source": "Instagram",
       "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra ceia de Natal antecipada chique em seu casarão na Barra da Tijuca",
+      "source": "Tempo Real",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -59,14 +83,6 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa e André Janones se pronunciam sobre rumores de romance",
-      "source": "VEJA",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
       "date": "17 Dec 2026",
@@ -75,25 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa e André Janones: entenda relação entre os dois após negativa de romance",
-      "source": "G1",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "O empresário Abdul Fares estaria empenhado em reconquistar Marina Ruy Barbosa. Fontes revelaram à coluna \"Retratos da Vida\", do @jornaloglobo, as tentativas do empresário e até uma suposta confissão dele. Ainda foram entregues interações que o ex-",
-      "source": "Instagram",
-      "date": "18 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Piovani debocha de Janones após fala sobre Marina Ruy Barbosa",
-      "source": "Metrópoles",
-      "date": "18 Dec 2026",
+      "text": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
+      "source": "O GLOBO",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
