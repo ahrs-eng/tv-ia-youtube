@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-23T21:56:05.936Z",
+  "updated": "2026-12-24T02:18:13.944Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
       "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
       "source": "Globo",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
-      "source": "Instagram",
-      "date": "22 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa domina o minimalismo com look P&B da Bottega Veneta e salto meia-pata",
-      "source": "FFW",
       "date": "23 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -35,41 +19,17 @@
       "weight": 3
     },
     {
-      "text": "Obsessão | Série do Prime Video com Marina Ruy Barbosa encerra gravações e revela primeira foto do elenco",
-      "source": "Omelete",
+      "text": "Marina Ruy Barbosa mostra bastidores de retorno à Globo",
+      "source": "NaTelinha",
       "date": "23 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
-      "source": "UOL",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa mostra ceia de Natal antecipada chique em seu casarão na Barra da Tijuca",
-      "source": "Tempo Real",
+      "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
+      "source": "Instagram",
       "date": "22 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Rui Barbosa sabe quem é o ‘cavalheiro’ Janones? Seus patrocinadores estão de acordo?",
-      "source": "Claudio Dantas",
-      "date": "20 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -83,9 +43,49 @@
       "weight": 3
     },
     {
-      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "text": "Obsessão | Série do Prime Video com Marina Ruy Barbosa encerra gravações e revela primeira foto do elenco",
+      "source": "Omelete",
+      "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra ceia de Natal antecipada chique em seu casarão na Barra da Tijuca",
+      "source": "Tempo Real",
+      "date": "22 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Rui Barbosa sabe quem é o ‘cavalheiro’ Janones? Seus patrocinadores estão de acordo?",
+      "source": "Claudio Dantas",
+      "date": "20 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa domina o minimalismo com look P&B da Bottega Veneta e salto meia-pata",
+      "source": "FFW",
+      "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
