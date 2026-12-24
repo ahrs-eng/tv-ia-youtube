@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-24T02:18:13.944Z",
+  "updated": "2026-12-24T09:09:39.184Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
       "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
       "source": "Globo",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
-      "source": "Estadão",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa mostra bastidores de retorno à Globo",
-      "source": "NaTelinha",
       "date": "23 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -43,9 +27,17 @@
       "weight": 3
     },
     {
-      "text": "Obsessão | Série do Prime Video com Marina Ruy Barbosa encerra gravações e revela primeira foto do elenco",
-      "source": "Omelete",
+      "text": "Marina Ruy Barbosa mostra bastidores de retorno à Globo",
+      "source": "NaTelinha",
       "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Polêmica em 2026: Marina Ruy Barbosa se envolve em confusão por anel de diamantes de R$ 6 milhões",
+      "source": "R7",
+      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -67,6 +59,22 @@
       "weight": 3
     },
     {
+      "text": "Obsessão | Série do Prime Video com Marina Ruy Barbosa encerra gravações e revela primeira foto do elenco",
+      "source": "Omelete",
+      "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
+      "source": "Estadão",
+      "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Marina Rui Barbosa sabe quem é o ‘cavalheiro’ Janones? Seus patrocinadores estão de acordo?",
       "source": "Claudio Dantas",
       "date": "20 Dec 2026",
@@ -75,17 +83,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa domina o minimalismo com look P&B da Bottega Veneta e salto meia-pata",
-      "source": "FFW",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
       "source": "UOL",
-      "date": "17 Dec 2026",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
