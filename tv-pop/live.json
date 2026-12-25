@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-24T21:34:56.198Z",
+  "updated": "2026-12-25T01:51:48.044Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
+    {
+      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
+      "source": "FFW",
+      "date": "24 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
     {
       "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
       "source": "Gazeta do Povo",
@@ -19,14 +27,6 @@
       "weight": 3
     },
     {
-      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
-      "source": "FFW",
-      "date": "24 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
       "source": "Globo",
       "date": "23 Dec 2026",
@@ -38,14 +38,6 @@
       "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
       "source": "Instagram",
       "date": "22 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Juíza de SP censura mais de 1.300 links sobre Marina Ruy Barbosa e ex-noivo",
-      "source": "Claudio Dantas",
-      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -75,6 +67,14 @@
       "weight": 3
     },
     {
+      "text": "Juíza de SP censura mais de 1.300 links sobre Marina Ruy Barbosa e ex-noivo",
+      "source": "Claudio Dantas",
+      "date": "24 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "O ritual peculiar de Marina Ruy Barbosa, aos 31 anos, para se desconectar do mundo: atriz é fã de mantras e recorre a momento de relaxamento no dia a dia. 'Tomo banho escutando música de São Miguel Arcanjo'",
       "source": "Purepeople",
       "date": "24 Dec 2026",
@@ -83,17 +83,17 @@
       "weight": 3
     },
     {
-      "text": "Polêmica em 2026: Marina Ruy Barbosa se envolve em confusão por anel de diamantes de R$ 6 milhões",
-      "source": "R7",
-      "date": "24 Dec 2026",
+      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
+      "source": "FFW",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "“Obsessão”: suspense com Marina Ruy Barbosa encerra gravações; saiba mais",
-      "source": "Tracklist",
-      "date": "24 Dec 2026",
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
