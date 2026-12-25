@@ -1,19 +1,11 @@
 {
-  "updated": "2026-12-25T15:59:14.773Z",
+  "updated": "2026-12-25T21:14:57.355Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
       "text": "'Romance em SP': Docy Moreira será madrinha de Marina Ruy Barbosa, que viverá personagem à la Andy, de 'O diabo veste Prada'",
       "source": "O GLOBO",
       "date": "25 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
-      "source": "FFW",
-      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,6 +27,14 @@
       "weight": 3
     },
     {
+      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
+      "source": "FFW",
+      "date": "24 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Justiça censura 1.338 links sobre Marina Ruy Barbosa e ex após briga por anel",
       "source": "Notícias da TV",
       "date": "24 Dec 2026",
@@ -43,7 +43,7 @@
       "weight": 3
     },
     {
-      "text": "Juíza de SP censura mais de 1.300 links sobre Marina Ruy Barbosa e ex-noivo",
+      "text": "Juíza censura mais de 1.300 links sobre Marina Ruy Barbosa",
       "source": "Claudio Dantas",
       "date": "24 Dec 2026",
       "hot": true,
@@ -75,9 +75,17 @@
       "weight": 3
     },
     {
-      "text": "Virginia e Marina Ruy Barbosa usaram verde no Natal; veja o que aconteceu",
-      "source": "Portal UAI",
+      "text": "Natal de luxo discreto! Marina Ruy Barbosa e os pais posam com suéteres combinando da Ralph Lauren com o icônico urso da grife, e o trio de tricôs soma mais de R$ 22 mil",
+      "source": "Terra",
       "date": "25 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Os detalhes da mesa de pré-Natal montada por Marina Ruy Barbosa",
+      "source": "VEJA RIO",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -86,14 +94,6 @@
       "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
       "source": "Globo",
       "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
-      "source": "FFW",
-      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
