@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T21:14:57.355Z",
+  "updated": "2026-12-26T01:19:06.078Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "'Romance em SP': Docy Moreira será madrinha de Marina Ruy Barbosa, que viverá personagem à la Andy, de 'O diabo veste Prada'",
-      "source": "O GLOBO",
+      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
+      "source": "Estadão",
       "date": "25 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -14,6 +14,14 @@
       "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
       "source": "Gazeta do Povo",
       "date": "24 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
+      "source": "Globo",
+      "date": "23 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,14 +59,6 @@
       "weight": 3
     },
     {
-      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
-      "source": "Estadão",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
       "source": "Poder360",
       "date": "17 Dec 2026",
@@ -76,24 +76,24 @@
     },
     {
       "text": "Natal de luxo discreto! Marina Ruy Barbosa e os pais posam com suéteres combinando da Ralph Lauren com o icônico urso da grife, e o trio de tricôs soma mais de R$ 22 mil",
-      "source": "Terra",
+      "source": "Purepeople",
       "date": "25 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Os detalhes da mesa de pré-Natal montada por Marina Ruy Barbosa",
-      "source": "VEJA RIO",
-      "date": "22 Dec 2026",
+      "text": "'Romance em SP': Docy Moreira será madrinha de Marina Ruy Barbosa, que viverá personagem à la Andy, de 'O diabo veste Prada'",
+      "source": "O GLOBO",
+      "date": "25 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
-      "source": "Globo",
-      "date": "23 Dec 2026",
+      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
+      "source": "FFW",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
