@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-26T19:01:33.146Z",
+  "updated": "2026-12-26T22:47:24.973Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
+    {
+      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
+      "source": "Globo",
+      "date": "26 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra lingerie para o Ano Novo",
+      "source": "O Dia",
+      "date": "26 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
     {
       "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
       "source": "Gazeta do Povo",
@@ -11,9 +27,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
-      "source": "Globo",
-      "date": "26 Dec 2026",
+      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
+      "source": "FFW",
+      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -27,9 +43,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
-      "source": "FFW",
-      "date": "22 Dec 2026",
+      "text": "Juíza de SP censura mais de 1.300 links sobre Marina Ruy Barbosa e ex-noivo",
+      "source": "Claudio Dantas",
+      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -43,9 +59,9 @@
       "weight": 3
     },
     {
-      "text": "Juíza de SP censura mais de 1.300 links sobre Marina Ruy Barbosa e ex-noivo",
-      "source": "Claudio Dantas",
-      "date": "24 Dec 2026",
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -59,24 +75,16 @@
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
+      "text": "Marina Ruy Barbosa posa de lingerie e web brinca com Vini Jr. e Janones",
+      "source": "O Tempo",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra ceia de Natal antecipada chique em seu casarão na Barra da Tijuca",
-      "source": "Tempo Real",
-      "date": "22 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa posta look de lingerie para o Réveillon e web cita Vini Jr. e Janones",
-      "source": "Diário do Pará",
+      "text": "Marina Ruy Barbosa revela seus rituais de autocuidado e conexão espiritual",
+      "source": "Terra",
       "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
@@ -86,14 +94,6 @@
       "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
       "source": "Globo",
       "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Justiça censura 1.338 links sobre Marina Ruy Barbosa e ex após briga por anel",
-      "source": "Notícias da TV",
-      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
