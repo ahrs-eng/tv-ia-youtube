@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T09:15:05.903Z",
+  "updated": "2026-12-27T16:20:30.829Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
-      "source": "Globo",
-      "date": "26 Dec 2026",
+      "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
+      "source": "Gazeta do Povo",
+      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
-      "source": "Gazeta do Povo",
-      "date": "24 Dec 2026",
+      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
+      "source": "Globo",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,17 +35,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Ano Novo",
-      "source": "O Dia",
-      "date": "26 Dec 2026",
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
-      "source": "UOL",
-      "date": "26 Dec 2026",
+      "text": "Marina Ruy Barbosa faz ensaio de lingerie, e seguidores citam Vini Jr. e Janones",
+      "source": "R7 Entretenimento",
+      "date": "27 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -62,6 +62,14 @@
       "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
       "source": "Poder360",
       "date": "17 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa mostra lingerie para o Ano Novo",
+      "source": "O Dia",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -86,14 +94,6 @@
       "text": "Marina Ruy Barbosa mostra ceia de Natal antecipada chique em seu casarão na Barra da Tijuca",
       "source": "Tempo Real",
       "date": "22 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa mostra bastidores de seu retorno às novelas da Globo: 'Já começamos'",
-      "source": "Globo",
-      "date": "23 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
