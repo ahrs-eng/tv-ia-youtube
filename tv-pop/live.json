@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:04:19.773Z",
+  "updated": "2026-12-29T01:54:30.213Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -11,9 +11,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
+      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
-      "date": "26 Dec 2026",
+      "date": "16 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Virginia Fonseca, Marina Ruy Barbosa e mais; quais casais de famosos se separaram em 2026",
+      "source": "Rádio Itatiaia",
+      "date": "28 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,17 +43,17 @@
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
+      "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
+      "source": "Instagram",
+      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
-      "source": "Instagram",
-      "date": "22 Dec 2026",
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -59,6 +67,14 @@
       "weight": 3
     },
     {
+      "text": "Marina Ruy Barbosa posa de lingerie branca e provoca reações nas redes",
+      "source": "Portal UAI",
+      "date": "28 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
       "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
       "source": "Estadão",
       "date": "23 Dec 2026",
@@ -67,17 +83,9 @@
       "weight": 3
     },
     {
-      "text": "Ex-noivo de Marina Ruy Barbosa tenta reconquistar atriz; veja detalhes",
-      "source": "Jornal O Sul",
-      "date": "28 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
+      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
       "source": "UOL",
-      "date": "16 Dec 2026",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -86,14 +94,6 @@
       "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
       "source": "Globo",
       "date": "26 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
-      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
-      "source": "FFW",
-      "date": "22 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
