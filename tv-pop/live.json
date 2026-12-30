@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:16:03.589Z",
+  "updated": "2026-12-30T11:05:57.376Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -27,17 +27,17 @@
       "weight": 3
     },
     {
-      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
-      "source": "FFW",
-      "date": "24 Dec 2026",
+      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+      "source": "Poder360",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
-      "source": "Poder360",
-      "date": "17 Dec 2026",
+      "text": "Trend do verão: Marina Ruy Barbosa resgata a estampa favorita dos anos 60 em look com babados",
+      "source": "FFW",
+      "date": "24 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -51,14 +51,6 @@
       "weight": 3
     },
     {
-      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
-      "source": "Estadão",
-      "date": "23 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa mostra lingerie para o Ano Novo",
       "source": "O Dia",
       "date": "26 Dec 2026",
@@ -67,9 +59,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
+      "text": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
+      "source": "Estadão",
+      "date": "23 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
       "source": "UOL",
-      "date": "26 Dec 2026",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -91,9 +91,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa antecipa o Natal e usa vestido preto de cetim com toque sofisticado",
-      "source": "FFW",
-      "date": "22 Dec 2026",
+      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
+      "source": "UOL",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
