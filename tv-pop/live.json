@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-01T17:08:37.326Z",
+  "updated": "2027-01-01T22:45:11.143Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
-      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
-      "source": "UOL",
-      "date": "16 Dec 2026",
+      "text": "Marina Ruy Barbosa escolhe looks diferentes para celebrar a chegada de 2027; veja fotos",
+      "source": "Gshow",
+      "date": "01 Jan 2027",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
-      "source": "O GLOBO",
-      "date": "17 Dec 2026",
+      "text": "Marina Ruy Barbosa usa dois looks para celebrar a chegada de 2027",
+      "source": "UOL",
+      "date": "01 Jan 2027",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -35,14 +35,6 @@
       "weight": 3
     },
     {
-      "text": "Antártida | Filme com Marina Ruy Barbosa chega à Globo como minissérie, com cenas inéditas",
-      "source": "Omelete",
-      "date": "30 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
       "source": "Gazeta do Povo",
       "date": "24 Dec 2026",
@@ -51,9 +43,17 @@
       "weight": 3
     },
     {
-      "text": "Fim de uma etapa! Marina Ruy Barbosa anunciou o encerramento das gravações de “Obsessão”, produção do Prime Video estrelada por ela, Marco Pigossi e Any Gabrielly. A atriz compartilhou um registro dos bastidores ao lado de colegas do elenco para c",
+      "text": "Antártida | Filme com Marina Ruy Barbosa chega à Globo como minissérie, com cenas inéditas",
+      "source": "Omelete",
+      "date": "30 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
       "source": "Instagram",
-      "date": "22 Dec 2026",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -75,7 +75,7 @@
       "weight": 3
     },
     {
-      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "text": "Marina Ruy Barbosa nega romance com deputado André Janones - 16/12/2026 - Celebridades",
       "source": "UOL",
       "date": "16 Dec 2026",
       "hot": true,
@@ -83,17 +83,17 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
-      "source": "Globo",
-      "date": "26 Dec 2026",
+      "text": "André Janones diz que está conhecendo melhor Marina Ruy Barbosa: 'Conexão'",
+      "source": "O GLOBO",
+      "date": "17 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa usou as redes sociais na noite desta quarta (16) após a repercussão de uma entrevista em que o deputado federal André Janones (Rede-MG) disse estar \"conhecendo melhor\" a atriz. Ela afirmou que não há envolvimento amoroso entre",
-      "source": "Instagram",
-      "date": "17 Dec 2026",
+      "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
+      "source": "UOL",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
