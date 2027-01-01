@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:38:27.412Z",
+  "updated": "2027-01-01T01:40:32.417Z",
   "note": "Cache editorial para o GitHub Pages. O navegador não raspa o X nem guarda chave. Atualize com node tv-pop/fetch-live.mjs (RSS público do Google Notícias). Fontes e o que respondeu no teste: tv-pop/FONTES.md.",
   "headlines": [
     {
@@ -59,14 +59,6 @@
       "weight": 3
     },
     {
-      "text": "Globo transforma filme com Marina Ruy Barbosa em minissérie para abrir 2027",
-      "source": "Portal Leo Dias",
-      "date": "30 Dec 2026",
-      "hot": true,
-      "theme": "marina",
-      "weight": 3
-    },
-    {
       "text": "Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'",
       "source": "UOL",
       "date": "16 Dec 2026",
@@ -75,9 +67,9 @@
       "weight": 3
     },
     {
-      "text": "Marina Ruy Barbosa sobre Janones: 'Não tem romance nenhum'",
-      "source": "O GLOBO",
-      "date": "16 Dec 2026",
+      "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e web reage citando Vini Jr. e Janones",
+      "source": "Globo",
+      "date": "26 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
@@ -94,6 +86,14 @@
       "text": "Marina Ruy Barbosa mostra lingerie para o Réveillon, e fãs citam Vini Jr. e Janones",
       "source": "UOL",
       "date": "26 Dec 2026",
+      "hot": true,
+      "theme": "marina",
+      "weight": 3
+    },
+    {
+      "text": "Marina Ruy Barbosa sobre Janones: 'Não tem romance nenhum'",
+      "source": "O GLOBO",
+      "date": "16 Dec 2026",
       "hot": true,
       "theme": "marina",
       "weight": 3
